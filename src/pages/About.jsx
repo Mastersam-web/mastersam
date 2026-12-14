@@ -1,4 +1,4 @@
-
+import heroImage from "../assets/img_6aa6f584e50074.78875901.jpeg";
 import { Link } from "react-router-dom";
 import {
   Target,
@@ -67,11 +67,11 @@ function About() {
           <div className="relative">
             <div className="absolute -left-5 -top-5 h-32 w-32 rounded-full bg-blue-100"></div>
 
-            <img
-              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85"
-              alt="Équipe travaillant ensemble sur un projet numérique"
-              className="relative h-[350px] w-full rounded-3xl object-cover shadow-xl md:h-[480px]"
-            />
+          <img
+  src={heroImage}
+  alt="Mastersam travaillant sur un projet de développement numérique"
+  className="relative h-[350px] w-full rounded-3xl object-cover shadow-xl md:h-[480px]"
+       />
 
             <div className="absolute -bottom-6 right-5 flex items-center gap-3 rounded-xl bg-white p-5 shadow-xl md:right-8">
               <div className="rounded-lg bg-blue-100 p-3 text-blue-600">

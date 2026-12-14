@@ -1,4 +1,4 @@
-
+import heroImage from "../assets/img_6aa6f584e50074.78875901.jpeg";
 import {
   ArrowRight,
   Code2,
@@ -94,11 +94,11 @@ function Home() {
           <div className="relative">
             <div className="absolute -inset-4 rounded-3xl bg-blue-600/20 blur-2xl"></div>
 
-            <img
-              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85"
-              alt="Espace de travail de développement informatique"
-              className="relative h-[350px] w-full rounded-3xl object-cover shadow-2xl md:h-[500px]"
-            />
+           <img
+          src={heroImage}
+          alt="Mastersam travaillant sur un projet de développement numérique"
+          className="relative h-[350px] w-full rounded-3xl object-cover shadow-xl md:h-[480px]"
+         />
 
             <div className="absolute -bottom-6 left-4 flex items-center gap-3 rounded-xl bg-white p-4 text-slate-900 shadow-xl md:left-8">
               <div className="rounded-lg bg-blue-100 p-3 text-blue-600">
