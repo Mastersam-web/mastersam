@@ -42,11 +42,11 @@ function Home() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
 
           {/* HERO TEXT */}
-          <div>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-sm text-blue-300">
+          { <div>
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full  px-4 py-2 text-sm text-white-300">
               <Sparkles size={16} />
               Bienvenue chez Mastersam
-            </div>
+            </div> }
 
             <h1 className="text-4xl font-extrabold leading-tight md:text-6xl">
               Construisons ensemble

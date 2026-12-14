@@ -93,10 +93,10 @@ ${formData.message}
                 <div>
                   <h3 className="font-bold text-slate-900">Email</h3>
                   <a
-                    href="mailto:contact@mastersam.com"
+                    href="mailto:samuelkashindi676@gmail.com"
                     className="mt-1 text-slate-600 hover:text-blue-600"
                   >
-                    contact@mastersam.com
+                    samuelkashindi676@gmail.com
                   </a>
                 </div>
               </div>
@@ -108,7 +108,7 @@ ${formData.message}
                 <div>
                   <h3 className="font-bold text-slate-900">Téléphone</h3>
                   <p className="mt-1 text-slate-600">
-                    +257 XX XX XX XX
+                    +257 68799545
                   </p>
                 </div>
               </div>

@@ -20,7 +20,7 @@ function Services() {
       title: "Développement Web",
       description:
         "Nous concevons des sites web modernes, professionnels, rapides et adaptés aux ordinateurs, tablettes et smartphones.",
-      technologies: ["React", "Next.js", "HTML", "CSS"]
+      technologies: ["React", "Next.js", "HTML", "CSS", "javaScript"]
     },
     {
       icon: Palette,
@@ -34,7 +34,7 @@ function Services() {
       title: "Applications mobiles",
       description:
         "Nous développons des applications mobiles intuitives et performantes pour répondre aux besoins des utilisateurs.",
-      technologies: ["Flutter", "React Native", "Android"]
+      technologies: ["Flutter"]
     },
     {
       icon: Database,

@@ -4,7 +4,7 @@ import Logo from "./Logo";
 function Footer() {
     return (
         <footer className="bg-slate-950 text-white">
-            <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-3">
+            <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-4">
 
                 <div>
                     <Logo light />
@@ -26,9 +26,21 @@ function Footer() {
                 </div>
 
                 <div>
+                    <h3 className="mb-3 text-lg font-bold">Jours et Heures de travail</h3>
+                    <div className="space-y-1 text-sm text-gray-400">
+                        <p>Lundi  : 8h-17h</p>
+                        <p>Mardi  : 8h-17h</p>
+                        <p>Mercredi  : 8h-17h</p>
+                        <p>jeudi  : 8h-17h</p>
+                        <p>Vendredi  : 8h-17h</p>
+
+                    </div>
+                </div>
+
+                <div>
                     <h3 className="mb-5 text-lg font-bold">Contact</h3>
                     <div className="space-y-3 text-sm text-gray-400">
-                        <p>Email : contact@mastersam.com</p>
+                        <p>Email : samuelkashindi676@gmail.com</p>
                         <p>Localisation : Bujumbura, Burundi</p>
                         <p>Disponibilité : Lundi - Samedi</p>
                     </div>
